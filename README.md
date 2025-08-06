@@ -1,6 +1,6 @@
 # 🎓 Student Management System – MS Access & VBA
 
-A simple yet effective **Student Management System** developed using **Microsoft Access** and **VBA**.  
+A simple yet effective **Student Management System** developed using **Microsoft Access**
 This project is ideal for training institutes or educational organizations to manage student records and course enrollments efficiently.
 
 ---
@@ -58,6 +58,4 @@ This project is ideal for training institutes or educational organizations to ma
 
 ## 📸 Screenshots
 
-> _(Add your own screenshots by uploading them and linking below)_
-
-| Student Form |
+<img width="1285" height="581" alt="image" src="https://github.com/user-attachments/assets/5bd8ce6f-fc8d-4051-80a9-1b72322f5f92" />
